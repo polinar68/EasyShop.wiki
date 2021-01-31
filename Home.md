@@ -6,8 +6,8 @@ npm install --save @fortawesome/fontawesome-free
 
 yarn add @fortawesome/fontawesome-free
 
-@fortawesome:registry=https://npm.fontawesome.com/
-//npm.fontawesome.com/:_authToken=TOKEN
+[@fortawesome:registry]=(https://npm.fontawesome.com/
+//npm.fontawesome.com/:_authToken=TOKEN)
 
 npm install --save @fortawesome/fontawesome-pro
 
